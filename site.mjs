@@ -9,7 +9,7 @@ export function renderSite(data) {
     <button class="card-media" data-open="${p.id}" aria-label="Ver ${esc(p.name)}">
       <img class="m1" src="img/${p.id}-0.jpg" alt="${esc(p.name)}" loading="lazy">
       <img class="m2" src="img/${p.id}-1.jpg" alt="" loading="lazy">
-      ${p.pair ? '<span class="badge">💞 Para parejas</span>' : ''}
+      ${p.section === 'parejas' && p.gender === 'mujer' ? '<span class="badge">Ella</span>' : ''}
       ${p.gender === 'hombre' ? '<span class="badge badge-men">Él</span>' : ''}
     </button>
     <div class="card-body">
@@ -446,7 +446,7 @@ function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add
 let cur = null, size = null, qty = 1;
 function openProduct(id) {
   const p = byId[id]; cur = p; size = null; qty = 1;
-  $('#mKick').textContent = p.gender === 'hombre' ? 'Para él' : (p.section === 'parejas' ? 'Para ella · parejas' : 'Para ella');
+  $('#mKick').textContent = p.gender === 'hombre' ? 'Para él' : 'Para ella';
   $('#mName').textContent = p.name; $('#mPrice').textContent = money(p.price);
   $('#mDesc').textContent = p.desc + ' Color: ' + p.color + '.';
   $('#mImg').src = 'img/' + p.id + '-0.jpg';
