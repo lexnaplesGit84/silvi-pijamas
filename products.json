@@ -1,0 +1,202 @@
+{
+ "store": {
+  "name": "Silvi",
+  "tagline": "Tienda by Silvia Caicedo",
+  "city": "Guayaquil · Ecuador",
+  "whatsapp": "593991037013",
+  "instagram": "",
+  "tiktok": "",
+  "preventa": "Entregas disponibles del 5 al 10 de diciembre",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "whatsappDisplay": "099 103 7013"
+ },
+ "sections": [
+  {
+   "id": "parejas",
+   "title": "Para parejas",
+   "subtitle": "Satén largo · combínalas para tu foto navideña"
+  },
+  {
+   "id": "largas",
+   "title": "Mujer · Pantalón largo",
+   "subtitle": "Satén premium, manga larga y pantalón"
+  },
+  {
+   "id": "short-ml",
+   "title": "Mujer · Short manga larga",
+   "subtitle": "Lo abrigadito con lo fresco"
+  },
+  {
+   "id": "short-mc",
+   "title": "Mujer · Short manga corta",
+   "subtitle": "Ligeras y perfectas para el calor de diciembre"
+  }
+ ],
+ "products": [
+  {
+   "id": "champagne-elegante-mujer",
+   "name": "Champagne Christmas Elegante",
+   "section": "parejas",
+   "gender": "mujer",
+   "price": 28,
+   "color": "Champagne · galletas de jengibre",
+   "pair": "champagne-elegante-hombre",
+   "desc": "Satén champagne con estampado de galletitas de jengibre y detalles festivos. Camisa manga larga con botones y pantalón largo.",
+   "img": [
+    "https://img.fotoscatalogo.com/uploads/p3052_9595a72f407654_1794986154.webp",
+    "https://img.fotoscatalogo.com/uploads/p3052_2a9e4da0431d72_1794986161.webp"
+   ]
+  },
+  {
+   "id": "champagne-elegante-hombre",
+   "name": "Champagne Elegante Men",
+   "section": "parejas",
+   "gender": "hombre",
+   "price": 28,
+   "color": "Champagne · galletas de jengibre",
+   "pair": "champagne-elegante-mujer",
+   "desc": "La versión para él: satén champagne con el mismo estampado navideño. Ideal para combinar en pareja.",
+   "img": [
+    "https://img.fotoscatalogo.com/uploads/p3052_bb2ed3d7386408_1794987005.webp",
+    "https://img.fotoscatalogo.com/uploads/p3052_d604ee2d7f9892_1794987010.webp"
+   ]
+  },
+  {
+   "id": "gala-vino-mujer",
+   "name": "Gala Vino Girls",
+   "section": "parejas",
+   "gender": "mujer",
+   "price": 28,
+   "color": "Rojo vino · vivos blancos",
+   "pair": "gala-vino-hombre",
+   "desc": "Satén rojo vino con botones frontales y delicados vivos blancos. Suave, elegante y muy navideña.",
+   "img": [
+    "https://img.fotoscatalogo.com/uploads/p3052_ea3cf330c3f455_1794982146.webp",
+    "https://img.fotoscatalogo.com/uploads/p3052_b06a2631182aa2_1794982175.webp"
+   ]
+  },
+  {
+   "id": "gala-vino-hombre",
+   "name": "Gala Vino Men",
+   "section": "parejas",
+   "gender": "hombre",
+   "price": 28,
+   "color": "Rojo vino · vivos blancos",
+   "pair": "gala-vino-mujer",
+   "desc": "Satén brillante color vino con vivos blancos para él. Hace juego con Gala Vino Girls.",
+   "img": [
+    "https://img.fotoscatalogo.com/uploads/p3052_f03d052d697e12_1794981484.webp",
+    "https://img.fotoscatalogo.com/uploads/p3052_8229b7b06631fc_1794981490.webp"
+   ]
+  },
+  {
+   "id": "candy-christmas",
+   "name": "Candy Christmas",
+   "section": "largas",
+   "gender": "mujer",
+   "price": 28,
+   "color": "Blanco · estampado navideño",
+   "desc": "Blanca con arbolitos, bastones de caramelo y estrellas. Blusa manga larga con botones y pantalón largo.",
+   "img": [
+    "https://img.fotoscatalogo.com/uploads/p3052_ae7ab9dd0dd959_1795407111.webp",
+    "https://img.fotoscatalogo.com/uploads/p3052_bb0552faa0915d_1795407126.webp"
+   ]
+  },
+  {
+   "id": "jingle-bell-pink",
+   "name": "Jingle Bell Pink",
+   "section": "largas",
+   "gender": "mujer",
+   "price": 28,
+   "color": "Rosa · Papá Noel",
+   "desc": "Satén rosado con estampado de Papá Noel y vivos rojos. Brillante, suave y súper cómoda.",
+   "img": [
+    "https://cdn.creativeclaw.co/u/5b083f68/images/1426a10f-e533-4238-a50e-27b48e0d5e5b.jpg",
+    "https://img.fotoscatalogo.com/uploads/p3052_401cb76a6ffbda_1795410614.webp"
+   ]
+  },
+  {
+   "id": "pink-christmas",
+   "name": "Pink Christmas",
+   "section": "short-ml",
+   "gender": "mujer",
+   "price": 24,
+   "color": "Rosa · bastones navideños",
+   "desc": "Conjunto de satén con bastoncitos navideños en tonos rosados: camisa manga larga y short.",
+   "img": [
+    "https://img.fotoscatalogo.com/uploads/p3052_b9d9c46a62ec4d_1794445434.webp",
+    "https://img.fotoscatalogo.com/uploads/p3052_bcd7447e7b0f33_1794445527.webp"
+   ]
+  },
+  {
+   "id": "navidad-rojo-clasico",
+   "name": "Navidad Rojo Clásico",
+   "section": "short-mc",
+   "gender": "mujer",
+   "price": 22,
+   "color": "Rojo · rayas satinadas",
+   "desc": "Rojo navideño con rayas satinadas. Un clásico elegante en manga corta y short.",
+   "img": [
+    "https://img.fotoscatalogo.com/uploads/p3052_4fd9dc395a4191_1794440005.webp",
+    "https://img.fotoscatalogo.com/uploads/p3052_590c2eab0a9791_1794440029.webp"
+   ]
+  },
+  {
+   "id": "cookie-dreams",
+   "name": "Cookie Dreams",
+   "section": "short-mc",
+   "gender": "mujer",
+   "price": 22,
+   "color": "Rosa · galletitas de jengibre",
+   "desc": "Rosa con galletitas de jengibre y detalles navideños. Dulce y cómoda para estar en casa.",
+   "img": [
+    "https://img.fotoscatalogo.com/uploads/p3052_18af9e98b87b7d_1795405090.webp",
+    "https://img.fotoscatalogo.com/uploads/p3052_2d083133e3066b_1795405095.webp"
+   ]
+  },
+  {
+   "id": "red-christmas",
+   "name": "Red Christmas",
+   "section": "short-mc",
+   "gender": "mujer",
+   "price": 22,
+   "color": "Rojo · bastones y estrellas",
+   "desc": "Rojo brillante con bastones y estrellas. Femenina, alegre y fresca.",
+   "img": [
+    "https://img.fotoscatalogo.com/uploads/p3052_bbcb3894135ad9_1795408020.webp",
+    "https://img.fotoscatalogo.com/uploads/p3052_1664ff558191e3_1795408041.webp"
+   ]
+  },
+  {
+   "id": "nieve-rosa",
+   "name": "Nieve Rosa",
+   "section": "short-mc",
+   "gender": "mujer",
+   "price": 22,
+   "color": "Rosa · copos de nieve",
+   "desc": "Rosa con copos de nieve y detalles navideños. Delicada y acogedora.",
+   "img": [
+    "https://cdn.creativeclaw.co/u/5b083f68/images/45bc4dd3-bb22-45d0-adfa-dba57fee270a.jpg",
+    "https://img.fotoscatalogo.com/uploads/p3052_af06775a49f73c_1795409248.webp"
+   ]
+  },
+  {
+   "id": "champagne-short",
+   "name": "Champagne Christmas Short",
+   "section": "short-mc",
+   "gender": "mujer",
+   "price": 22,
+   "color": "Champagne · vivo oscuro",
+   "desc": "Satén champagne con galletitas de jengibre, vivos oscuros y short cómodo.",
+   "img": [
+    "https://img.fotoscatalogo.com/uploads/p3052_d25c7f310953d2_1795409829.webp",
+    "https://img.fotoscatalogo.com/uploads/p3052_49926427c1bf6f_1795409837.webp"
+   ]
+  }
+ ]
+}
