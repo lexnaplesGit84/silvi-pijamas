@@ -60,7 +60,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,250,247,.92);backdro
 .nav{display:flex;align-items:center;justify-content:space-between;height:78px}
 .nav .logo{--s:.72}
 .nav-links{display:flex;gap:26px;font-size:14px;font-weight:500}
-.nav-links a{color:var(--ink);text-decoration:none}
+.nav-links a{color:var(--ink);text-decoration:none;white-space:nowrap;cursor:pointer}
 .nav-links a:hover{color:var(--wine)}
 .cart-btn{display:flex;align-items:center;gap:8px;background:var(--teal);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;font-weight:500}
 .cart-count{background:#fff;color:var(--teal);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;font-weight:700}
@@ -162,17 +162,47 @@ footer a{color:#fff}
 .warn{color:var(--wine);font-size:13px;margin-top:8px;min-height:18px}
 
 /* cart drawer */
-.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:#fff;z-index:60;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column;box-shadow:-20px 0 50px -20px rgba(0,0,0,.3)}
+.drawer{position:fixed;top:0;right:0;height:100%;height:100dvh;width:min(440px,100%);background:#fff;z-index:60;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column;box-shadow:-20px 0 50px -20px rgba(0,0,0,.3)}
+.drawer-body{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.drawer-foot{padding:14px 22px 18px;border-top:1px solid var(--line);background:#fff;box-shadow:0 -8px 20px -14px rgba(0,0,0,.25)}
+.sum{display:flex;justify-content:space-between;font-size:14px;margin:3px 0;color:#6b5158}
+.sum.disc{color:#1a7f4b;font-weight:600}
+.qbtn{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);font-weight:700;line-height:1}
+.ci-qty{display:inline-flex;align-items:center;gap:8px;margin-top:6px}
+.ci .old{text-decoration:line-through;color:var(--muted);font-weight:400;font-size:12px;display:block;text-align:right}
+.ci .tag-desc{display:inline-block;background:#e7f6ee;color:#1a7f4b;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;margin-top:4px}
+.bank-box{margin-top:12px;background:#fff;border:1.5px dashed var(--rose);border-radius:14px;padding:12px 14px;font-size:12.5px;line-height:1.5}
+.bank-box b{color:var(--wine)}
+.bank-box .bk{padding:6px 0;border-bottom:1px dashed var(--line)}
+.bank-box .bk:last-child{border-bottom:0}
+.copy{font-size:11px;color:var(--teal);text-decoration:underline;margin-left:6px}
+.tiers{margin-top:14px;background:var(--blush);border-radius:14px;padding:10px 14px;font-size:13px}
+.tiers b{color:var(--wine)}
+.tiers table{width:100%;border-collapse:collapse;margin-top:6px}
+.tiers td{padding:3px 0}
+.tiers td:last-child{text-align:right;font-weight:600}
+.tier-note{font-size:12px;color:#1a7f4b;font-weight:600;margin-top:6px}
+.banks{margin-top:40px}
+.banks h3{font-family:'Playfair Display',serif;text-align:center;font-size:26px;color:var(--wine-dark);margin-bottom:18px}
+.bank-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bank-card{background:#fff;border-radius:20px;padding:20px 22px;border:1px solid var(--line);box-shadow:0 10px 30px -22px rgba(110,17,41,.5)}
+.bank-card h4{font-size:16px;color:var(--teal);margin-bottom:10px}
+.bank-card li{list-style:none;font-size:13.5px;line-height:1.6;padding-left:20px;position:relative;color:#5c454c;word-break:break-word}
+.bank-card li::before{content:'•';position:absolute;left:4px;color:var(--rose-deep);font-weight:700}
+.qty-strip{background:#fff;border:1.5px solid var(--rose);border-radius:16px;padding:12px 18px;margin-top:22px;font-size:14px;text-align:center;color:#5c454c}
+.qty-strip b{color:var(--wine)}
+main#catalogo{scroll-margin-top:170px}
+#info{scroll-margin-top:80px}
 .drawer.show{transform:none}
 .drawer-head{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}
 .drawer-head h3{font-family:'Playfair Display',serif;font-size:24px;color:var(--wine-dark)}
-.drawer-items{flex:1;overflow:auto;padding:8px 22px}
+.drawer-items{padding:8px 22px}
 .ci{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line)}
 .ci img{width:64px;height:78px;object-fit:cover;border-radius:10px}
 .ci h4{font-size:14px;font-weight:600}
 .ci small{color:var(--muted)}
 .ci .rm{color:var(--muted);font-size:12px;text-decoration:underline}
-.drawer-form{padding:16px 22px;border-top:1px solid var(--line);background:var(--cream)}
+.drawer-form{padding:6px 22px 18px;border-top:1px solid var(--line);background:var(--cream)}
 .drawer-form label{display:block;font-size:12px;font-weight:600;margin:10px 0 5px}
 .drawer-form input,.drawer-form select,.drawer-form textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit;font-size:14px;background:#fff}
 .total{display:flex;justify-content:space-between;font-weight:700;font-size:18px;margin:14px 0 4px}
@@ -192,7 +222,10 @@ footer a{color:#fff}
   .hero-ctas{justify-content:center}
   .hero-art{height:400px;max-width:520px;margin:0 auto;width:100%}
   .info-grid{grid-template-columns:1fr}
-  .nav-links{display:none}
+  .nav{flex-wrap:wrap;height:auto;padding:10px 20px 0}
+  .nav-links{order:3;width:100%;overflow-x:auto;gap:18px;padding:10px 0 12px;font-size:13.5px}
+  .bank-grid{grid-template-columns:1fr}
+  main#catalogo{scroll-margin-top:150px}
 }
 @media (max-width:640px){
   .grid{grid-template-columns:repeat(2,1fr);gap:12px}
@@ -203,6 +236,7 @@ footer a{color:#fff}
   .price{font-size:17px}.btn-add{padding:7px 10px;font-size:12px}
   .modal{grid-template-columns:1fr}
   .tools{position:static;padding:14px 0 10px}
+  header{position:sticky}
   .chips{flex-wrap:nowrap;overflow-x:auto;width:100%}
   .chip{white-space:nowrap}
   .search{flex:1 1 100%}
@@ -214,7 +248,7 @@ footer a{color:#fff}
 <div class="topbar">🎄 <b>Pre-venta Navidad</b> · ${esc(store.preventa)} · Pedidos por WhatsApp</div>
 <header><div class="wrap nav">
   <a href="#" style="text-decoration:none">${logo(1)}</a>
-  <nav class="nav-links"><a href="#coleccion">Colección</a><a href="#coleccion" data-jump="parejas">Parejas</a><a href="#info">Envíos y pagos</a><a href="catalogo-silvi.pdf" target="_blank">Catálogo PDF</a></nav>
+  <nav class="nav-links"><a data-go="todos">Colección</a><a data-go="parejas">💞 Parejas</a><a data-go="mujer">Mujer</a><a data-go="hombre">Hombre</a><a data-go="info">Envíos y pagos</a><a href="catalogo-silvi.pdf" target="_blank">📄 Catálogo PDF</a></nav>
   <button class="cart-btn" id="openCart">🛍️ <span>Mi pedido</span><span class="cart-count" id="cartCount">0</span></button>
 </div></header>
 
@@ -224,7 +258,7 @@ footer a{color:#fff}
     <h1>Colección <span class="script">Navideña</span></h1>
     <span class="ribbon">Pre-venta</span>
     <p class="lead">Pijamas de satén suaves y brillantes para ella, para él y para combinar en pareja. Separa la tuya ahora y recíbela a tiempo para Navidad.</p>
-    <div class="hero-ctas"><a class="btn btn-primary" href="#coleccion">🛍️ Ver colección</a><a class="btn btn-ghost" href="catalogo-silvi.pdf" target="_blank">📄 Descargar catálogo</a></div>
+    <div class="hero-ctas"><a class="btn btn-primary" data-go="todos">🛍️ Ver colección</a><a class="btn btn-ghost" href="catalogo-silvi.pdf" target="_blank">📄 Descargar catálogo</a></div>
     <div class="date-pill">📅 <div>Entregas disponibles del<strong>5 al 10 de diciembre</strong></div></div>
   </div>
   <div class="hero-art">
@@ -245,7 +279,7 @@ footer a{color:#fff}
   <label class="search">🔍<input id="q" placeholder="Buscar pijama…" autocomplete="off"></label>
 </div></div>
 
-<main class="wrap">${sectionHtml}<p class="empty" id="empty">No encontramos pijamas con esa búsqueda 🎀</p></main>
+<main class="wrap" id="catalogo"><div class="qty-strip">🎁 <b>Más llevas, menos pagas:</b> desde 2 pijamas del mismo modelo el precio por unidad baja automáticamente en tu pedido.</div>${sectionHtml}<p class="empty" id="empty">No encontramos pijamas con esa búsqueda 🎀</p></main>
 
 <section class="info" id="info"><div class="wrap">
   <h2>¡Somos tienda online!</h2>
@@ -265,6 +299,7 @@ footer a{color:#fff}
       <li>Arma tu pedido aquí y envíalo por WhatsApp con un clic.</li>
       <li>${esc(store.preventa)}.</li></ul></div>
   </div>
+  <div class="banks" id="bancos"><h3>💳 Datos para transferencia</h3><div class="bank-grid">${(store.banks || []).map((b) => `<div class="bank-card"><h4>🏦 ${esc(b.bank)}</h4><ul><li>${esc(b.type)}</li><li>Número: <b>${esc(b.number)}</b></li>${b.name ? `<li>Nombre: ${esc(b.name)}</li>` : ''}<li>Cédula / RUC: ${esc(b.id)}</li><li>Correo: ${esc(b.email)}</li></ul></div>`).join('')}</div><p class="sub" style="margin-top:16px">Envía el comprobante por WhatsApp para confirmar tu pedido.</p></div>
   <div class="pdf-cta"><a class="btn btn-primary" href="catalogo-silvi.pdf" target="_blank">📄 Descargar catálogo en PDF</a></div>
 </div></section>
 
@@ -291,6 +326,7 @@ footer a{color:#fff}
     <div class="lbl">Cantidad</div>
     <div class="qty"><button id="qMinus">−</button><span id="qVal">1</span><button id="qPlus">+</button></div>
     <div class="add-row"><button class="btn btn-primary" id="mAdd">Agregar al pedido</button></div>
+    <div class="tiers" id="mTiers"></div>
     <button class="pair-link" id="mPair"></button>
   </div>
 </div></div>
@@ -298,18 +334,25 @@ footer a{color:#fff}
 <div class="backdrop" id="bd"></div>
 <aside class="drawer" id="drawer" aria-label="Mi pedido">
   <div class="drawer-head"><h3>Mi pedido</h3><button class="close" style="position:static" id="cClose">×</button></div>
-  <div class="drawer-items" id="cItems"></div>
-  <div class="drawer-form">
-    <label>Nombre</label><input id="fName" placeholder="Tu nombre">
-    <label>Entrega</label>
-    <select id="fShip">
-      <option>Delivery en Guayaquil (costo según sector)</option>
-      <option>Servientrega Guayaquil ($3)</option>
-      <option>Servientrega otras provincias ($6–$7)</option>
-    </select>
-    <label>Ciudad / dirección</label><input id="fAddr" placeholder="Ciudad, sector o dirección">
-    <label>Pago</label>
-    <select id="fPay"><option>Transferencia / depósito</option><option>Contra entrega (abono $10)</option></select>
+  <div class="drawer-body">
+    <div class="drawer-items" id="cItems"></div>
+    <div class="drawer-form" id="cForm">
+      <label>Nombre</label><input id="fName" placeholder="Tu nombre">
+      <label>Entrega</label>
+      <select id="fShip">
+        <option>Delivery en Guayaquil (costo según sector)</option>
+        <option>Servientrega Guayaquil ($3)</option>
+        <option>Servientrega otras provincias ($6–$7)</option>
+      </select>
+      <label>Ciudad / dirección</label><input id="fAddr" placeholder="Ciudad, sector o dirección">
+      <label>Pago</label>
+      <select id="fPay"><option>Transferencia / depósito</option><option>Contra entrega (abono $10)</option></select>
+      <div class="bank-box" id="bankBox"></div>
+    </div>
+  </div>
+  <div class="drawer-foot">
+    <div class="sum"><span>Subtotal</span><span id="cSub">$0,00</span></div>
+    <div class="sum disc" id="cDiscRow"><span>Descuento por cantidad</span><span id="cDisc">$0,00</span></div>
     <div class="total"><span>Total pijamas</span><span id="cTotal">$0,00</span></div>
     <p class="note">El costo de envío se confirma por WhatsApp.</p>
     <button class="btn btn-wa" id="sendWa">💬 Enviar pedido por WhatsApp</button>
@@ -350,23 +393,50 @@ document.querySelectorAll('.chip').forEach(b => b.onclick = () => {
   document.querySelectorAll('.chip').forEach(x => x.classList.remove('on'));
   b.classList.add('on'); filter = b.dataset.f; applyFilter();
 });
-document.querySelector('[data-jump="parejas"]').onclick = () => document.querySelector('[data-f="parejas"]').click();
+function setFilter(f) { document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x.dataset.f === f)); filter = f; applyFilter(); }
+document.querySelectorAll('[data-go]').forEach(a => a.onclick = (e) => {
+  e.preventDefault();
+  const g = a.dataset.go;
+  if (g === 'info') { document.getElementById('info').scrollIntoView({ behavior: 'smooth' }); return; }
+  setFilter(g);
+  document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' });
+});
 $('#q').oninput = (e) => { query = e.target.value.trim().toLowerCase(); applyFilter(); };
 
 // cart (kept in memory, with a light localStorage convenience)
 let cart = [];
 try { cart = JSON.parse(localStorage.getItem('silvi-cart') || '[]').filter(i => byId[i.id]); } catch (e) {}
 function saveCart() { try { localStorage.setItem('silvi-cart', JSON.stringify(cart)); } catch (e) {} }
-function renderCart() {
-  const n = cart.reduce((a, i) => a + i.q, 0);
-  $('#cartCount').textContent = n;
-  $('#cItems').innerHTML = cart.length ? cart.map((i, k) => {
-    const p = byId[i.id];
-    return '<div class="ci"><img src="img/' + p.id + '-0.jpg" alt=""><div><h4>' + p.name + '</h4><small>Talla ' + i.s + ' · ' + i.q + ' × ' + money(p.price) + '</small><br><button class="rm" data-rm="' + k + '">Quitar</button></div><b>' + money(p.price * i.q) + '</b></div>';
-  }).join('') : '<p style="padding:30px 0;color:var(--muted);text-align:center">Tu pedido está vacío 🎀<br>Elige tus pijamas favoritas.</p>';
-  $('#cTotal').textContent = money(cart.reduce((a, i) => a + byId[i.id].price * i.q, 0));
-  document.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { cart.splice(+b.dataset.rm, 1); saveCart(); renderCart(); });
+const unitFor = (p, n) => n >= 2 && p.tiers ? p.tiers[String(Math.min(n, 5))] : p.price;
+function qtyByProduct() { const m = {}; cart.forEach(i => { m[i.id] = (m[i.id] || 0) + i.q; }); return m; }
+function calc() {
+  const qp = qtyByProduct(); let sub = 0, tot = 0;
+  const lines = cart.map(i => { const p = byId[i.id]; const u = unitFor(p, qp[i.id]); sub += p.price * i.q; tot += u * i.q; return { i, p, u, n: qp[i.id] }; });
+  return { lines, sub, tot, disc: sub - tot };
 }
+function renderCart() {
+  const c = calc();
+  $('#cartCount').textContent = cart.reduce((a, i) => a + i.q, 0);
+  $('#cItems').innerHTML = cart.length ? c.lines.map(({ i, p, u, n }, k) =>
+    '<div class="ci"><img src="img/' + p.id + '-0.jpg" alt=""><div><h4>' + p.name + '</h4><small>Talla ' + i.s + ' · ' + money(u) + ' c/u</small>' +
+    (u < p.price ? '<br><span class="tag-desc">Precio por llevar ' + n + ' de este modelo</span>' : '') +
+    '<div class="ci-qty"><button class="qbtn" data-dec="' + k + '">−</button><b>' + i.q + '</b><button class="qbtn" data-inc="' + k + '">+</button><button class="rm" data-rm="' + k + '">Quitar</button></div></div>' +
+    '<div><b>' + money(u * i.q) + '</b>' + (u < p.price ? '<span class="old">' + money(p.price * i.q) + '</span>' : '') + '</div></div>'
+  ).join('') : '<p style="padding:30px 0;color:var(--muted);text-align:center">Tu pedido está vacío 🎀<br>Elige tus pijamas favoritas.</p>';
+  $('#cSub').textContent = money(c.sub);
+  $('#cDisc').textContent = '− ' + money(c.disc);
+  $('#cDiscRow').style.display = c.disc > 0.001 ? 'flex' : 'none';
+  $('#cTotal').textContent = money(c.tot);
+  $('#cForm').style.display = cart.length ? '' : 'none';
+  document.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { cart.splice(+b.dataset.rm, 1); saveCart(); renderCart(); });
+  document.querySelectorAll('[data-inc]').forEach(b => b.onclick = () => { cart[+b.dataset.inc].q++; saveCart(); renderCart(); });
+  document.querySelectorAll('[data-dec]').forEach(b => b.onclick = () => { const it = cart[+b.dataset.dec]; it.q--; if (it.q < 1) cart.splice(+b.dataset.dec, 1); saveCart(); renderCart(); });
+}
+const BANKS = STORE.banks || [];
+function bankText(b) { return b.bank + ' — ' + b.type + '\\nNúmero: ' + b.number + (b.name ? '\\nNombre: ' + b.name : '') + '\\nCédula/RUC: ' + b.id + '\\nCorreo: ' + b.email; }
+$('#bankBox').innerHTML = '<b>Datos para transferencia</b>' + BANKS.map(b => '<div class="bk">🏦 <b>' + b.bank + '</b> · ' + b.type + '<br>N.º ' + b.number + (b.name ? ' · ' + b.name : '') + '<br>Cédula/RUC ' + b.id + ' · ' + b.email + '</div>').join('');
+function toggleBank() { $('#bankBox').style.display = $('#fPay').selectedIndex === 0 ? 'block' : 'none'; }
+$('#fPay').onchange = toggleBank; toggleBank();
 function openCart() { $('#drawer').classList.add('show'); $('#bd').classList.add('show'); }
 function closeCart() { $('#drawer').classList.remove('show'); $('#bd').classList.remove('show'); }
 $('#openCart').onclick = openCart; $('#cClose').onclick = closeCart; $('#bd').onclick = closeCart;
@@ -388,6 +458,7 @@ function openProduct(id) {
   $('#mSizes').innerHTML = STORE.sizes.map(s => '<button class="size" data-s="' + s + '">' + s + '</button>').join('');
   document.querySelectorAll('.size').forEach(b => b.onclick = () => { size = b.dataset.s; $('#mWarn').textContent = ''; document.querySelectorAll('.size').forEach(x => x.classList.toggle('on', x === b)); });
   $('#qVal').textContent = 1; $('#mWarn').textContent = '';
+  $('#mTiers').innerHTML = p.tiers ? '<b>🎁 Más llevas, menos pagas</b> (mismo modelo, cualquier talla)<table><tr><td>1 unidad</td><td>' + money(p.price) + ' c/u</td></tr>' + [2, 3, 4, 5].map(n => '<tr><td>' + n + (n === 5 ? ' o más' : '') + ' unidades</td><td>' + money(p.tiers[n]) + ' c/u</td></tr>').join('') + '</table>' : '';
   if (p.pair) { $('#mPair').style.display = 'block'; $('#mPair').textContent = '💞 Combínala con: ' + byId[p.pair].name + ' (' + money(byId[p.pair].price) + ')'; $('#mPair').onclick = () => openProduct(p.pair); }
   else $('#mPair').style.display = 'none';
   $('#ov').classList.add('show');
@@ -407,11 +478,14 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') { $('#ov').c
 
 $('#sendWa').onclick = () => {
   if (!cart.length) { toast('Agrega al menos una pijama'); return; }
-  const lines = cart.map(i => { const p = byId[i.id]; return '• ' + i.q + ' × ' + p.name + ' — Talla ' + i.s + ' — ' + money(p.price * i.q); });
-  const total = cart.reduce((a, i) => a + byId[i.id].price * i.q, 0);
+  const c = calc();
+  const lines = c.lines.map(({ i, p, u }) => '• ' + i.q + ' × ' + p.name + ' — Talla ' + i.s + ' — ' + money(u) + ' c/u = ' + money(u * i.q));
+  const transfer = $('#fPay').selectedIndex === 0;
   const msg = '¡Hola Silvi! 🎄 Quiero hacer este pedido de la pre-venta navideña:\\n\\n' + lines.join('\\n') +
-    '\\n\\nTotal pijamas: ' + money(total) +
-    '\\nNombre: ' + ($('#fName').value || '-') + '\\nEntrega: ' + $('#fShip').value + '\\nDirección: ' + ($('#fAddr').value || '-') + '\\nPago: ' + $('#fPay').value;
+    (c.disc > 0.001 ? '\\n\\nSubtotal: ' + money(c.sub) + '\\nDescuento por cantidad: −' + money(c.disc) : '') +
+    '\\nTotal pijamas: ' + money(c.tot) +
+    '\\n\\nNombre: ' + ($('#fName').value || '-') + '\\nEntrega: ' + $('#fShip').value + '\\nDirección: ' + ($('#fAddr').value || '-') + '\\nPago: ' + $('#fPay').value +
+    (transfer ? '\\n(Te envío el comprobante de la transferencia por aquí)' : '');
   window.open(waBase + '?text=' + encodeURIComponent(msg), '_blank');
 };
 renderCart();

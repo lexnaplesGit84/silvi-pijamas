@@ -20,7 +20,8 @@ export function renderCatalog(data, imgBase, fontBase) {
       <p class="desc">${esc(p.desc)}</p>
       <div class="sz"><span>Tallas</span>${store.sizes.map((s) => `<b>${s}</b>`).join('')}</div>
       ${p.pair ? `<div class="pair">💞 Combínala con <b>${esc(byId[p.pair].name)}</b></div>` : ''}
-      <div class="tag"><small>Precio</small>${money(p.price)}</div>
+      <div class="pricing"><div class="tag"><small>Precio</small>${money(p.price)}</div>
+      ${p.tiers ? `<div class="tiersline"><div class="tt">🎁 Más llevas, menos pagas</div>${[2, 3, 4, 5].map((n) => `<div>${n}${n === 5 ? ' o más' : ''} unidades: <b>${money(p.tiers[n])}</b> c/u</div>`).join('')}</div>` : ''}</div>
     </div>
   </div>`;
 
@@ -35,8 +36,9 @@ export function renderCatalog(data, imgBase, fontBase) {
   </section>`).join('');
 
   const priceRows = sections.map((s) => `
-    <tr class="sec"><td colspan="2">${esc(s.title)}</td></tr>
-    ${products.filter((p) => p.section === s.id).map((p) => `<tr><td>${esc(p.name)}${p.gender === 'hombre' ? ' <em>(él)</em>' : ''}</td><td>${money(p.price)}</td></tr>`).join('')}`).join('');
+    <tr class="sec"><td colspan="6">${esc(s.title)}</td></tr>
+    ${products.filter((p) => p.section === s.id).map((p) => `<tr><td>${esc(p.name)}${p.gender === 'hombre' ? ' <em>(él)</em>' : ''}</td><td>${money(p.price)}</td>${[2, 3, 4, 5].map((n) => `<td>${p.tiers ? money(p.tiers[n]) : ''}</td>`).join('')}</tr>`).join('')}`).join('');
+  const banks = (store.banks || []).map((b) => `<div class="bk"><b>${esc(b.bank)}</b><br>${esc(b.type)}<br>N.º <b>${esc(b.number)}</b>${b.name ? '<br>' + esc(b.name) : ''}<br>CI/RUC ${esc(b.id)}<br>${esc(b.email)}</div>`).join('');
 
   return `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
 ${fontFaces(fontBase)}
@@ -113,14 +115,27 @@ body{font-family:'Poppins',sans-serif;color:var(--ink);-webkit-print-color-adjus
 .foot{position:absolute;left:14mm;right:14mm;bottom:8mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--muted);border-top:.3mm solid var(--line);padding-top:2.5mm}
 
 /* back */
-.back{background:linear-gradient(170deg,var(--blush) 0%,var(--blush-2) 100%);padding:16mm 22mm;text-align:center}
-.back h2{font-family:'Playfair Display',serif;font-size:26pt;color:var(--wine-dark);margin-top:8mm}
-table{width:100%;border-collapse:collapse;margin-top:6mm;background:#fff;border-radius:6mm;overflow:hidden;font-size:10.5pt;text-align:left}
-td{padding:2.4mm 7mm;border-bottom:.3mm solid var(--line)}
-td:last-child{text-align:right;font-weight:700;color:var(--wine)}
+.back{background:linear-gradient(170deg,var(--blush) 0%,var(--blush-2) 100%);padding:10mm 14mm;text-align:center}
+.pricing{display:flex;align-items:center;gap:5mm;margin-top:4mm}
+.pricing .tag{margin-top:0;flex:none;width:27mm;height:27mm;font-size:18pt}
+.tiersline{background:#e7f6ee;border-radius:3mm;padding:2mm 3mm;font-size:8pt;white-space:nowrap;line-height:1.55;color:#3b2a30}
+.tiersline .tt{color:#1a7f4b;font-weight:700;margin-bottom:.5mm}
+.tiersline b{color:var(--wine)}
+tr.hd td{background:var(--rose-deep);color:#fff;font-weight:600;font-size:8.5pt;text-align:center}
+tr.hd td:first-child{text-align:left}
+.banks{margin-top:5mm;text-align:left}
+.bt{font-weight:700;color:var(--wine);font-size:12pt;text-align:center;margin-bottom:2.5mm}
+.bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm}
+.bk{background:#fff;border:.4mm dashed var(--rose);border-radius:3mm;padding:2.5mm 3.5mm;font-size:8.5pt;line-height:1.45;word-break:break-word}
+.bk b{color:var(--teal)}
+.back h2{font-family:'Playfair Display',serif;font-size:22pt;color:var(--wine-dark);margin-top:3mm}
+table{width:100%;border-collapse:collapse;margin-top:4mm;background:#fff;border-radius:5mm;overflow:hidden;font-size:9.5pt;text-align:left}
+td{padding:1.6mm 3mm;border-bottom:.3mm solid var(--line)}
+td+td{text-align:right;white-space:nowrap}
+td:nth-child(2){font-weight:700;color:var(--wine)}
 tr.sec td{background:var(--wine);color:#fff;font-weight:600;font-size:9pt;letter-spacing:1px;text-transform:uppercase}
 em{color:var(--muted);font-style:normal;font-size:9pt}
-.contact{margin-top:9mm;font-family:'Great Vibes',cursive;font-size:30pt;color:var(--wine)}
+.contact{margin-top:4mm;font-family:'Great Vibes',cursive;font-size:30pt;color:var(--wine)}
 .contact-line{font-size:11pt;margin-top:1mm}
 </style></head><body>
 
@@ -169,7 +184,8 @@ ${prodPages}
 <section class="page back">
   ${logo(1.1)}
   <h2>Lista de precios</h2>
-  <table>${priceRows}</table>
+  <table><tr class="hd"><td>Precio por unidad según cantidad (mismo modelo)</td><td>1 u</td><td>2 u</td><td>3 u</td><td>4 u</td><td>5+ u</td></tr>${priceRows}</table>
+  <div class="banks"><div class="bt">💳 Datos para transferencia</div><div class="bgrid">${banks}</div></div>
   <div class="contact">¡Haz tu pedido!</div>
   <div class="contact-line">${store.whatsapp ? 'WhatsApp ' + esc(store.whatsappDisplay) + ' · ' : ''}${esc(store.city)}</div>
   <div class="contact-line" style="color:var(--wine);font-weight:600;margin-top:2mm">${esc(store.preventa)}</div>

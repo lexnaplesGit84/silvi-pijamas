@@ -13,7 +13,32 @@
    "L",
    "XL"
   ],
-  "whatsappDisplay": "099 103 7013"
+  "whatsappDisplay": "099 103 7013",
+  "banks": [
+   {
+    "bank": "Banco Pichincha",
+    "type": "Cuenta de ahorros",
+    "number": "2206565220",
+    "id": "0803792993",
+    "email": "silviacaicedo1996@gmail.com"
+   },
+   {
+    "bank": "Banco Guayaquil",
+    "type": "Cuenta de ahorros",
+    "number": "0038251622",
+    "name": "Silvia Yolanis Caicedo Jacome",
+    "id": "0803792993",
+    "email": "silviacaicedo1996@gmail.com"
+   },
+   {
+    "bank": "Produbanco",
+    "type": "Cuenta de ahorros nacional",
+    "number": "12015245166",
+    "name": "Silvia Yolanis Caicedo",
+    "id": "0803792993",
+    "email": "silviacaicedo1996@gmail.com"
+   }
+  ]
  },
  "sections": [
   {
@@ -50,7 +75,13 @@
    "img": [
     "https://img.fotoscatalogo.com/uploads/p3052_9595a72f407654_1794986154.webp",
     "https://img.fotoscatalogo.com/uploads/p3052_2a9e4da0431d72_1794986161.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 27,
+    "3": 26,
+    "4": 25.25,
+    "5": 24.75
+   }
   },
   {
    "id": "champagne-elegante-hombre",
@@ -64,7 +95,13 @@
    "img": [
     "https://img.fotoscatalogo.com/uploads/p3052_bb2ed3d7386408_1794987005.webp",
     "https://img.fotoscatalogo.com/uploads/p3052_d604ee2d7f9892_1794987010.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 27,
+    "3": 26,
+    "4": 25.25,
+    "5": 24.75
+   }
   },
   {
    "id": "gala-vino-mujer",
@@ -78,7 +115,13 @@
    "img": [
     "https://img.fotoscatalogo.com/uploads/p3052_ea3cf330c3f455_1794982146.webp",
     "https://img.fotoscatalogo.com/uploads/p3052_b06a2631182aa2_1794982175.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 27,
+    "3": 26,
+    "4": 25.25,
+    "5": 24.75
+   }
   },
   {
    "id": "gala-vino-hombre",
@@ -92,7 +135,13 @@
    "img": [
     "https://img.fotoscatalogo.com/uploads/p3052_f03d052d697e12_1794981484.webp",
     "https://img.fotoscatalogo.com/uploads/p3052_8229b7b06631fc_1794981490.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 27,
+    "3": 26,
+    "4": 25.25,
+    "5": 24.75
+   }
   },
   {
    "id": "candy-christmas",
@@ -105,7 +154,13 @@
    "img": [
     "https://img.fotoscatalogo.com/uploads/p3052_ae7ab9dd0dd959_1795407111.webp",
     "https://img.fotoscatalogo.com/uploads/p3052_bb0552faa0915d_1795407126.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 27,
+    "3": 26,
+    "4": 25.25,
+    "5": 24.75
+   }
   },
   {
    "id": "jingle-bell-pink",
@@ -118,7 +173,13 @@
    "img": [
     "https://cdn.creativeclaw.co/u/5b083f68/images/1426a10f-e533-4238-a50e-27b48e0d5e5b.jpg",
     "https://img.fotoscatalogo.com/uploads/p3052_401cb76a6ffbda_1795410614.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 27,
+    "3": 26,
+    "4": 25.25,
+    "5": 24.75
+   }
   },
   {
    "id": "pink-christmas",
@@ -131,7 +192,13 @@
    "img": [
     "https://img.fotoscatalogo.com/uploads/p3052_b9d9c46a62ec4d_1794445434.webp",
     "https://img.fotoscatalogo.com/uploads/p3052_bcd7447e7b0f33_1794445527.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 23,
+    "3": 22.25,
+    "4": 21.5,
+    "5": 21
+   }
   },
   {
    "id": "navidad-rojo-clasico",
@@ -144,7 +211,13 @@
    "img": [
     "https://img.fotoscatalogo.com/uploads/p3052_4fd9dc395a4191_1794440005.webp",
     "https://img.fotoscatalogo.com/uploads/p3052_590c2eab0a9791_1794440029.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 21,
+    "3": 20.5,
+    "4": 19.75,
+    "5": 19.25
+   }
   },
   {
    "id": "cookie-dreams",
@@ -157,7 +230,13 @@
    "img": [
     "https://img.fotoscatalogo.com/uploads/p3052_18af9e98b87b7d_1795405090.webp",
     "https://img.fotoscatalogo.com/uploads/p3052_2d083133e3066b_1795405095.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 21,
+    "3": 20.5,
+    "4": 19.75,
+    "5": 19.25
+   }
   },
   {
    "id": "red-christmas",
@@ -170,7 +249,13 @@
    "img": [
     "https://img.fotoscatalogo.com/uploads/p3052_bbcb3894135ad9_1795408020.webp",
     "https://img.fotoscatalogo.com/uploads/p3052_1664ff558191e3_1795408041.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 21,
+    "3": 20.5,
+    "4": 19.75,
+    "5": 19.5
+   }
   },
   {
    "id": "nieve-rosa",
@@ -183,7 +268,13 @@
    "img": [
     "https://cdn.creativeclaw.co/u/5b083f68/images/45bc4dd3-bb22-45d0-adfa-dba57fee270a.jpg",
     "https://img.fotoscatalogo.com/uploads/p3052_af06775a49f73c_1795409248.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 21,
+    "3": 20.5,
+    "4": 19.75,
+    "5": 19.5
+   }
   },
   {
    "id": "champagne-short",
@@ -196,7 +287,13 @@
    "img": [
     "https://img.fotoscatalogo.com/uploads/p3052_d25c7f310953d2_1795409829.webp",
     "https://img.fotoscatalogo.com/uploads/p3052_49926427c1bf6f_1795409837.webp"
-   ]
+   ],
+   "tiers": {
+    "2": 21,
+    "3": 20.5,
+    "4": 19.75,
+    "5": 19.5
+   }
   }
  ]
 }
