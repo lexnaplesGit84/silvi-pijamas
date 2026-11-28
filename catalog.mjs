@@ -14,7 +14,7 @@ export function renderCatalog(data, imgBase, fontBase) {
       <img class="small" src="${img(p, 1)}">
     </div>
     <div class="txt">
-      <div class="kick">${esc(secTitle[p.section])}${p.gender === 'hombre' ? ' · Para él' : ''}</div>
+      <div class="kick">${p.section === 'parejas' ? (p.gender === 'hombre' ? 'Para él · combina en pareja' : 'Para ella · combina en pareja') : esc(secTitle[p.section])}</div>
       <h2>${esc(p.name)}</h2>
       <div class="color">${esc(p.color)}</div>
       <p class="desc">${esc(p.desc)}</p>
